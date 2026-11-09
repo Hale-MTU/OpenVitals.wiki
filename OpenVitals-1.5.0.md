@@ -1,0 +1,18 @@
+Released 2026-06-24.
+
+- Add configurable Android home screen widgets for Daily Readiness, Body Energy, Today Vitals, and selected metric summaries.
+- Improve GPS activity recording with split analysis, voice announcements, marker preferences, and cleaner non-GPS activity validation.
+- Add set-based training timers and Health Connect training-plan support for activity entries and recordings.
+- Let OpenVitals-owned hydration, body, vitals, and mindfulness entries edit their date and time as well as values.
+- Add a cached metric summary layer and background warmup to make dashboard and period detail loads faster.
+- Make large Apple Health imports safer with streaming conversions, narrower import repository boundaries, and clearer worker dependency handling.
+- Restore Google Play internal testing uploads on tag builds and production promotion from the approved Woodpecker deployment.
+- Refresh Health Connect permission guidance, remember the last custom hydration amount, update runtime/test dependencies with Gradle locks, add `Gemfile.lock`, and split large feature files.
+
+Distribution flow:
+
+- Codeberg release with signed APK and signed Android App Bundle assets.
+- Google Play internal testing and production promotion restored in Woodpecker/Fastlane.
+
+---
+_Generated from [`docs/releases/1.5.0.md`](https://github.com/Hale-MTU/OpenVitals/blob/main/docs/releases/1.5.0.md). Edit it there; changes made here are overwritten._
