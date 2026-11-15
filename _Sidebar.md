@@ -100,6 +100,7 @@
 - [[Medical Records: What Is Left|Medical-Records-What-Is-Left]]
 
 **Releases**
+- [[OpenVitals 2.17.0|OpenVitals-2.17.0]]
 - [[OpenVitals 2.16.0|OpenVitals-2.16.0]]
 - [[OpenVitals 2.15.2|OpenVitals-2.15.2]]
 - [[OpenVitals 2.15.1|OpenVitals-2.15.1]]
