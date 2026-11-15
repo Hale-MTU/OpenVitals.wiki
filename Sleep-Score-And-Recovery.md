@@ -1,6 +1,6 @@
 > **Status:** Current implemented behavior; caffeine sleep integration remains a proposal.
 > **Audience:** Users and contributors.
-> **Implementation:** `features/recovery`, `features/sleep`, `domain/insights/SleepScore.kt`.
+> **Implementation:** `features/recovery`, `features/sleep`, `insights/SleepScore.kt` in health-calculations.
 > **Navigation:** opened from the sleep detail experience; widget `SLEEP`.
 > **Related:** [Feature map](Feature-Map), [Sleep tracking](Sleep-Tracking), [Caffeine sleep proposal](Caffeine-Detail-And-Future-Sleep-Insights).
 

@@ -1,6 +1,6 @@
 > **Status:** Current implemented behavior.
 > **Audience:** Users and contributors.
-> **Implementation:** `features/bodyenergy`, `features/readiness`, `domain/insights/BodyEnergyTimeline.kt`, `domain/insights/BodyEnergyCalibrationFit.kt`.
+> **Implementation:** `features/bodyenergy`, `features/readiness`, `insights/BodyEnergyTimeline.kt` and `preferences/BodyEnergyCalibration.kt` in health-calculations.
 > **Navigation:** `Screen.BodyEnergyDetails`, widget `BODY_ENERGY`, settings section `RECOVERY`.
 > **Related:** [Feature map](Feature-Map), [Daily readiness](Daily-Readiness), [Sleep score and recovery](Sleep-Score-And-Recovery), [Home screen widgets](Home-Screen-Widgets).
 
@@ -105,7 +105,7 @@ The worst two meet at the floor, which is the bound doing its job.
 
 Changing any of this changes every stored day, so
 `BodyEnergyTimelineAlgorithmVersion` is bumped and the cached timelines
-recompute. See `domain/insights/BodyEnergyTimeline.kt`.
+recompute. See `insights/BodyEnergyTimeline.kt` in health-calculations.
 
 ## Signals
 

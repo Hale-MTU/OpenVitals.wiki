@@ -1,6 +1,6 @@
 > **Status:** Current implemented behavior.
 > **Audience:** Users and contributors.
-> **Implementation:** `features/readiness`, `features/bodyenergy`, `domain/insights`.
+> **Implementation:** `features/readiness`, `features/bodyenergy`, `insights` in health-calculations.
 > **Navigation:** `Screen.DailyReadiness`, `Screen.BodyEnergyDetails`, `Screen.TrainingReadinessDetails`, `Screen.StressDetails`.
 > **Related:** [Feature map](Feature-Map), [Body Energy](Body-Energy), [Sleep score and recovery](Sleep-Score-And-Recovery).
 
