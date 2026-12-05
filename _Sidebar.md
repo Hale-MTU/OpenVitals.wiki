@@ -27,6 +27,7 @@
 - [[Hydration|Hydration]]
 - [[Manual Entry Of Metrics|Manual-Entry-Of-Metrics]]
 - [[Medical Records|Medical-Records]]
+- [[Medications|Medications]]
 - [[Metric Detail Customization|Metric-Detail-Customization]]
 - [[Mindfulness|Mindfulness]]
 - [[Non Health Connect Metrics Dashboard|Non-Health-Connect-Metrics-Dashboard]]
@@ -48,6 +49,7 @@
 - [[How-to Guides|How-to-Guides]]
 - [[Add Elevation Tiles|Add-Elevation-Tiles]]
 - [[Add Offline Maps|Add-Offline-Maps]]
+- [[Import A Medicine Register|Import-A-Medicine-Register]]
 
 **App**
 - [[App Guide|App-Guide]]
@@ -99,6 +101,7 @@
 - [[Cycle Tracking: Design and Status|Cycle-Tracking-Design-and-Status]]
 - [[Medical Records Through Health Connect|Medical-Records-Through-Health-Connect]]
 - [[Medical Records: What Is Left|Medical-Records-What-Is-Left]]
+- [[Medication Tracking: Design and Status|Medication-Tracking-Design-and-Status]]
 
 **Releases**
 - [[OpenVitals 2.18.0|OpenVitals-2.18.0]]
