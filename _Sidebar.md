@@ -104,6 +104,7 @@
 - [[Medication Tracking: Design and Status|Medication-Tracking-Design-and-Status]]
 
 **Releases**
+- [[OpenVitals 2.19.0|OpenVitals-2.19.0]]
 - [[OpenVitals 2.18.0|OpenVitals-2.18.0]]
 - [[OpenVitals 2.17.0|OpenVitals-2.17.0]]
 - [[OpenVitals 2.16.0|OpenVitals-2.16.0]]
