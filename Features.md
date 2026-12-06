@@ -44,6 +44,7 @@ Use the [feature map](Feature-Map) when you need the route/widget/package mappin
 - [CSV import](CSV-Import): mapped import of body measurements, vitals, steps and nutrition from a CSV file, and the app's own workout export read back one workout a row.
 - [Health report export](Health-Report-Export): PDF report of selected metrics built from Health Connect, to share or save.
 - [Sync with another phone](Sync-With-Another-Phone): copying Health Connect records between two phones over Bluetooth.
+- [Backup](Backup): everything in one password-encrypted file, saved where you choose and restored from there.
 - [Share with other apps](Share-With-Other-Apps): a read-only provider other apps query, one Android permission per data group.
 - [Offline maps support](Offline-Maps-Support): PMTiles or Mapsforge packs for local activity maps.
 - [Elevation correction](Elevation-Correction): imported routes take their altitude from SRTM tiles stored on the phone.

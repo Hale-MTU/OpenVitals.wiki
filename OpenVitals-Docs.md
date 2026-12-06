@@ -16,6 +16,7 @@ Recently added feature pages:
 
 - [Elevation correction](Elevation-Correction): imported routes take their altitude from SRTM tiles stored on the phone.
 - [Sync with another phone](Sync-With-Another-Phone): copying Health Connect records between two phones over Bluetooth.
+- [Backup](Backup): everything in one password-encrypted file, saved where you choose and restored from there.
 
 ## Contribute And Architecture
 

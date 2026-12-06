@@ -6,6 +6,7 @@
 - [[Activity And Training Plans|Activity-And-Training-Plans]]
 - [[Activity Metrics|Activity-Metrics]]
 - [[Apple Health Import|Apple-Health-Import]]
+- [[Backup|Backup]]
 - [[Beverage Logging And Caffeine|Beverage-Logging-And-Caffeine]]
 - [[Bluetooth LE Sensors|Bluetooth-LE-Sensors]]
 - [[Body Energy|Body-Energy]]
