@@ -176,6 +176,10 @@ For the route, widget, package, and documentation mapping, see [`docs/features/f
 - View data confidence for aggregate and raw data.
 - View latest, average, lowest, highest, readings/logged days, previous-period comparison, and personal baseline where applicable.
 - View blood pressure latest, average, highest, readings, previous-period comparison, and personal baseline.
+- Filter blood pressure to all day, morning and evening, morning, or evening, with the hours set in Settings, Vitals; the chart, statistics, latest category and reading list follow the filter, which is remembered.
+- Compare the period's morning and evening blood pressure averages, and the two together, with reading counts and the average pulse saved with OpenVitals readings.
+- Include blood pressure's morning, evening and combined averages, with the average pulse, in the PDF health report, and a pulse column beside each reading saved with one.
+- Keep the PDF health report's blood pressure to the morning, the evening, or both.
 - View context cards for blood pressure categories, resting heart rate, oxygen saturation, respiratory rate, and body temperature.
 - Distinguish editable OpenVitals vitals entries from read-only external entries.
 
@@ -518,6 +522,11 @@ For the route, widget, package, and documentation mapping, see [`docs/features/f
 - See when weight or height comes from a recorded measurement rather than a typed value.
 - Have a changed weight or height saved as a real body measurement, so one number serves BMI, FFMI context, Body Energy, and caffeine estimates.
 - Set the metabolism factors that change how quickly caffeine is cleared. All are optional, and leaving them alone uses population averages.
+
+### Vitals Settings
+
+- Choose the guideline that names blood pressure categories: ACC/AHA 2017, ESH 2023, ESC 2024, or ISH 2020.
+- Set the hours that count as morning and as evening for blood pressure, from 04:00 to 12:00 and from 19:00 to 02:00 unless changed. Evening may run past midnight; where the two overlap, a reading counts as morning.
 
 ### Cycle Tracking Settings
 
