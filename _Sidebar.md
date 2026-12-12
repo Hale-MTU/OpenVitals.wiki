@@ -39,6 +39,7 @@
 - [[Privacy, Support, And Diagnostics|Privacy-Support-And-Diagnostics]]
 - [[Recording Of Activity|Recording-Of-Activity]]
 - [[Reminders|Reminders]]
+- [[Running dynamics|Running-dynamics]]
 - [[Settings And Preferences|Settings-And-Preferences]]
 - [[Share With Other Apps|Share-With-Other-Apps]]
 - [[Sleep Score And Recovery|Sleep-Score-And-Recovery]]
