@@ -1,6 +1,6 @@
 > **Status:** Current implemented behavior.
 > **Audience:** Users and contributors.
-> **Implementation:** `features/manualentry` and child packages for activity, hydration, food, nutrition, body, vitals, and mindfulness.
+> **Implementation:** `features/manualentry` and child packages for activity, hydration, food, nutrition, body, vitals, mindfulness, and sleep.
 > **Navigation:** `Screen.ManualEntry` and manual entry routes; widgets in `ManualEntryWidgetId`.
 > **Related:** [Feature map](Feature-Map), [Permissions](Permissions), [Beverage logging and caffeine](Beverage-Logging-And-Caffeine), [Food logging](Food-Logging).
 
@@ -19,6 +19,7 @@ OpenVitals supports explicit logging for:
 - Nutrition totals typed in directly: energy, protein, total fat and total carbohydrate on one form, plus any other nutrient Health Connect stores (fiber, sugar, fats, vitamins, minerals) added from a chooser. One save writes one Health Connect nutrition record; blank fields are left out, and the date and time can be set back to log earlier days. Caffeine is not offered, because it is logged as a drink. Amounts do not change with the unit system, matching the nutrition screens: energy in kcal, the macros in grams, and vitamins and minerals in the mg or µg a nutrition label uses. These records are not drinks, so the beverage screens skip them.
 - Activity sessions, optionally with routes, distance, elevation, calories, repetitions, title, and notes.
 - Mindfulness sessions through a timer or manual duration.
+- Sleep, for a night or a nap no device tracked: the day of waking up, when sleep began and when it ended. It has no stages. See [Sleep tracking](Sleep-Tracking#sleep-entered-by-hand).
 - Body measurements such as weight, height, and body fat.
 - Vitals such as blood pressure, SpO2, respiratory rate, and body temperature.
 
