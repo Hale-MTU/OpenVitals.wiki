@@ -11,6 +11,7 @@ Settings centralize app preferences, Health Connect access, imports, sensors, ph
 Settings is a list of section cards. Tapping one opens it:
 
 - Display.
+- Reminders, every reminder on one screen.
 - Activities.
 - Sensors and devices, for Bluetooth LE sensors.
 - Nutrition.
@@ -80,11 +81,11 @@ Settings, Backup exports everything phone sync can carry, the settings themselve
 
 ## Cycle
 
-The Cycle section holds tracking contexts (PMS, PMDD, endometriosis, PCOS, perimenopause, thyroid), the age band, the cycle reminder configuration, a journal backup card that exports the journal to a JSON file and imports one back, and a "Delete cycle journal" action. The age band follows the body profile's birth year when one is set; the picker is the fallback. Contexts and age band only shape the estimate's width and the day log's suggested symptoms. They are stored in their own preferences file and never written to Health Connect. Deleting the journal removes the day logs, the exclusions and every cycle setting from the device after a confirmation, and leaves Health Connect records alone. See [Cycle tracking](Cycle-Tracking) and [Reminders](Reminders).
+The Cycle section holds tracking contexts (PMS, PMDD, endometriosis, PCOS, perimenopause, thyroid), the age band, the pill scheme, a Reminders row that opens the cycle reminders in Settings → Reminders, a journal backup card that exports the journal to a JSON file and imports one back, and a "Delete cycle journal" action. The age band follows the body profile's birth year when one is set; the picker is the fallback. Contexts and age band only shape the estimate's width and the day log's suggested symptoms. They are stored in their own preferences file and never written to Health Connect. Deleting the journal removes the day logs, the exclusions and every cycle setting from the device after a confirmation, and leaves Health Connect records alone. See [Cycle tracking](Cycle-Tracking) and [Reminders](Reminders).
 
 ## Goals And Reminders
 
-Settings expose local goals and reminders for supported metric families, including hydration, mindfulness, and cycle reminders.
+Goals are set on their metric's screen. Every reminder (medications, hydration, mindfulness, cycle, and a list of the visit reminders) is set in Settings → Reminders; see [Reminders](Reminders). Medications has no Settings row: it opens from its dashboard tile, the Log grid, a reminder and medical records.
 
 Goals and reminders are local app preferences. They help shape guidance and notifications but do not create Health Connect health records by themselves.
 
