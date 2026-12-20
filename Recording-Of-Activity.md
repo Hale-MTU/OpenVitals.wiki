@@ -8,7 +8,7 @@ OpenVitals can record activities locally, review the result, and then save the a
 
 ## GPS Activity
 
-GPS recording is for route-backed activities such as walking, running, or cycling. The recording flow can track location points, distance, elevation, moving time, pauses, and route preview data. When the activity is finished, the user reviews the draft before saving it to Health Connect.
+GPS recording is for route-backed activities such as walking, running, or cycling. The recording flow can track location points, distance, elevation, moving time, pauses, and route preview data. When the activity is finished, the user reviews the draft before saving it to Health Connect. The finished recording is kept until it is saved or discarded, and its save sets the workout's id aside before it writes. A save cut short (the app closed, the markers not stored) and tried again writes the same workout and records, not a second set. Once the workout is in, a retry updates it, and Discard drops only what was not stored yet. A workout deleted in the meantime is not written again. Leaving the form during a save does not stop it: opening the form again waits for that save.
 
 The recording flow supports:
 
@@ -38,11 +38,11 @@ Depending on the activity and available sensors, OpenVitals can show repetition 
 
 ## Sensor Support
 
-OpenVitals has experimental Bluetooth LE support for paired heart-rate, cycling cadence, cycling power, and footpod devices during recording. Bluetooth and notification permissions are requested only where Android requires them.
+OpenVitals has experimental Bluetooth LE support for paired heart-rate, cycling cadence, cycling power, and footpod devices during recording. Bluetooth and notification permissions are requested only where Android requires them. Start asks for the notification permission before a recording on the phone begins, from the setup screen (the dashboard's Start opens it directly) and from the recording screen: the recording runs as a foreground service, which shows its notification. Allow continues the start. When Android no longer shows its prompt, the app's notification settings open instead. After a refusal the recorder stays idle and offers a Notification settings button; coming back from there keeps the setup as it was and leaves starting to the user.
 
 ## Recording Without GPS
 
-A GPS-capable activity such as a run or a ride can be recorded with GPS switched off from the setup screen. No location permission is requested and no fix is waited for. The session becomes a timed recording with duration and heart rate.
+A GPS-capable activity such as a run or a ride can be recorded with GPS switched off from the setup screen. No location permission is requested and no fix is waited for. The session becomes a timed recording with duration and heart rate. When the activity counts steps and the physical activity permission is still missing, Start asks for it and the recording starts at the grant, still without GPS, unless a heart rate recovery test is set to come first.
 
 The barometer and the step detector keep running, because neither needs a position, so elevation gain and steps are still recorded. Distance can be typed into the form when saving. What is lost is only what genuinely comes from location: the map, automatic distance, pace, and splits.
 
