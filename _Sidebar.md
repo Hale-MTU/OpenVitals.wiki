@@ -187,6 +187,7 @@
 
 **Project**
 - [[Agents|Agents]]
+- [[Use of AI in Hale development|Use-of-AI-in-Hale-development]]
 - [[Changelog|Changelog]]
 - [[Feature Inventory|Feature-Inventory]]
 - [[Privacy Policy|Privacy-Policy]]
