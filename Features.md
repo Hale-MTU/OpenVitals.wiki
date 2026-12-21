@@ -39,7 +39,7 @@ Use the [feature map](Feature-Map) when you need the route/widget/package mappin
 - [Food logging](Food-Logging): a food catalog the user builds, with a name, amount, category and nutrients per food, logged as nutrition records.
 - [Recording of activity](Recording-Of-Activity): GPS and repetition-oriented activity recording before saving to Health Connect.
 - [Activity and training plans](Activity-And-Training-Plans): planned workouts, activity setup defaults, favorite activities, repetitions, sets, and review flows.
-- [Bluetooth LE sensors](Bluetooth-LE-Sensors): supported heart-rate, cadence, power, and footpod sensors during activity recording.
+- [Sensors through OpenWatch](Sensors-Through-OpenWatch): the heart rate, cadence, power, speed and foot pod readings a recording takes from the devices paired in OpenWatch.
 - [GPX/KML/KMZ/TCX route import](GPX-KML-KMZ-TCX-Route-Import): route and indoor activity file import for review before saving.
 - [FIT files import](FIT-Files-Import): Settings Data Importers support for FIT activity, course, and workout files.
 - [CSV import](CSV-Import): mapped import of body measurements, vitals, steps and nutrition from a CSV file, and the app's own workout export read back one workout a row.

@@ -77,15 +77,15 @@ is where an earlier hand-tally drifted). One row is an exception: the
 | Section | Cases | PORTED | DIVERGED | MISSING | N/A-WIDGET | N/A-FRAMEWORK | N/A-BEHAVIOR | BLOCKED |
 |---|---|---|---|---|---|---|---|---|
 | [Manual entry / hydration / mindfulness / caffeine](manual-entry) | 537 | 453 | 39 | 0 | 19 | 9 | 17 | 0 |
-| [Other features (settings, activity, sleep, heart, imports/csv+route, bodyenergy, readiness, widgets, onboarding, achievements)](Flutter-Kotlin-test-parity-matrix-features-section) | 871 | 619 | 73 | 26 | 23 | 123 | 7 | 0 |
-| [Dashboard + device sync](Flutter-to-Kotlin-test-parity-matrix-dashboard-devicesync) | 89 | 70 | 9 | 0 | 4 | 6 | 0 | 0 |
+| [Other features (settings, activity, sleep, heart, imports/csv+route, bodyenergy, readiness, widgets, onboarding, achievements)](Flutter-Kotlin-test-parity-matrix-features-section) | 858 | 609 | 73 | 26 | 23 | 120 | 7 | 0 |
+| [Dashboard + device sync](Flutter-to-Kotlin-test-parity-matrix-dashboard-devicesync) | 80 | 61 | 9 | 0 | 4 | 6 | 0 | 0 |
 | [Apple Health import](apple-health-import) | 97 | 70 | 4 | 0 | 0 | 23 | 0 | 0 |
 | [Body / cycle / recovery](body-cycle-recovery) | 48 | 44 | 2 | 0 | 0 | 2 | 0 | 0 |
-| [Domain / data / core](Flutter---Kotlin-test-parity-domain-data-core-contract-state-navigation-di-bootstrap-l10n-widget-test) | 1,055 | 729 | 85 | 9 | 5 | 222 | 5 | 0 |
+| [Domain / data / core](Flutter---Kotlin-test-parity-domain-data-core-contract-state-navigation-di-bootstrap-l10n-widget-test) | 1,055 | 728 | 86 | 9 | 5 | 222 | 5 | 0 |
 | [UI / goldens / integration (the device rows left with the device layer)](Flutter-Kotlin-test-parity-matrix-ui-goldens-integration-fixtures) | 744 | 646 | 65 | 9 | 6 | 10 | 0 | 8 |
-| **Total** | **3,441** | **2,631** | **277** | **44** | **57** | **395** | **29** | **8** |
+| **Total** | **3,419** | **2,611** | **278** | **44** | **57** | **392** | **29** | **8** |
 
-Of the 2,952 portable cases (PORTED + DIVERGED + MISSING), **2,631 are ported
+Of the 2,933 portable cases (PORTED + DIVERGED + MISSING), **2,611 are ported
 1:1** — up from 1,365 when the matrix was first built. Each section ends with a
 `### Portable gaps` list of what it still has outstanding and a "blocked on a
 behavior decision" section for rows no test can fix. The 44 remaining MISSING
@@ -149,8 +149,6 @@ Fixed during the parity work rather than deferred:
 - `HydrationReminderController.handleQuickAdd` swallows a failing re-anchor: a
   reminder is a nicety and must never undo a drink that already landed.
 - `Float.dragSteps` short-circuits a zero step instead of dividing by it.
-- `BleDeviceRepository.updateBatteryLevel` early-returns on an unchanged percent,
-  so an identical reading neither re-persists nor advances `batteryUpdatedAt`.
 - The skin-temperature card reads the newest entry that actually CARRIES a delta
   — the same population its chart draws — so a delta-less newest reading no
   longer blanks it.
